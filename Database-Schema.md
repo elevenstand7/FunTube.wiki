@@ -27,11 +27,27 @@
 | `updated_at`  | datetime  | not null                       |
 
 * index on `user_id`
-* `user_id` belongs to `user`
+* `user_id` references to `user`
 * `videos` belongs to `user`
 * `videos` has many `comments`
 * `videos` has many `likes`/`dislikes`
 
 ***
 
-`comments`
+### `comments`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `body`        | text      | not null                       |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `video_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+
+* index on `author_id` and `video_id`
+* `author_id` references to `user`
+* `video_id` references to `video`
+
+***
