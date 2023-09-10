@@ -28,9 +28,9 @@
 
 * index on `user_id`
 * `user_id` belongs to `user`
-`videos` belongs to `user`
-`videos` has many `comments`
-`videos` has many `likes`/`dislikes`
+* `videos` belongs to `user`
+* `videos` has many `comments`
+* `videos` has many `likes`/`dislikes`
 
 ***
 
