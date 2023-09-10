@@ -61,3 +61,7 @@
 | `video_id`    | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+* index on `user_id` and `video_id`
+* `user_id` references to `user`
+* `video_id` references to `video`
