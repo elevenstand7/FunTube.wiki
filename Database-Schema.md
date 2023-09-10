@@ -12,3 +12,6 @@
 
 * index on `username`, `email`, and `session_token`
 * `users` have many `videos` and `comments`
+
+***
+
