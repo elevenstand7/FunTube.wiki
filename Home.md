@@ -1,1 +1,1 @@
-Welcome to the FunTube wiki!
+Welcome to the  wiki!
