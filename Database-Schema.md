@@ -51,3 +51,5 @@
 * `video_id` references to `video`
 
 ***
+
+### `likes`/`dislikes`
