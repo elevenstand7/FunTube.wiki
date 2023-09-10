@@ -9,7 +9,14 @@ FunTube is a YouTube clone project, which is a video-sharing platform that allow
 * Users can't make comments, like videos, and upload videos without logging in 
 ### 3. Videos(09/20, 2 days)
 * User can see a list of videos on the homepage
-* User can upload videos
 ### 4. Comments (09/22, 2 days)
-
-
+* Sign-in users can add comments to videos
+* Users can edit and delete their comments
+### 5. Favorites(09/26, 1-2 days)
+* User can like/dislike videos
+### 6. Channel(09/27, 2 days)
+* Users can have their channel as a personal profile to organize their uploaded videos
+* Users can customize their channel
+### 7. Production README(09/28, 0.5 days)
+### 8. Bonus Feature: Upload Videos
+* Sign-in users can upload videos
