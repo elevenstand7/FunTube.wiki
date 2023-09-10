@@ -14,7 +14,8 @@
 * `users` have many `videos` and `comments`
 
 ***
-`videos`
+
+### `videos`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -27,4 +28,6 @@
 
 * index on `user_id`
 * `user_id` belongs to `user`
+
+***
 
