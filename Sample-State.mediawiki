@@ -59,6 +59,7 @@
                 author_id:2,
                 video_id:3
             },
+        }
         likes:{
             1:{
                 id: 1,
