@@ -88,13 +88,13 @@
         }
     },
     session: {
-		currentUser: 1
-	},
-	ui: {
-		modal: true
-	},
-	errors: {
-		userErrors: ['Incorrect username/email/password'],
-		sessionErrors: ['session expired']
-	}
+        currentUser: 1
+    },
+    ui: {
+        modal: true
+    },
+    errors: {
+        userErrors: ['Incorrect username/email/password'],
+        sessionErrors: ['session expired']
+    }
 }
