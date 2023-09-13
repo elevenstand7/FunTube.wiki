@@ -2,7 +2,7 @@ Welcome to the FunTube wiki!
 
 # FunTube Design Documents
 
-[FunTube Live](www.google.com)
+[FunTube Live](https://www.google.com)
 
 * [Feature List](https://github.com/elevenstand7/FunTube/wiki/Feature-List#feature-list)
 
