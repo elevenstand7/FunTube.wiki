@@ -8,4 +8,4 @@ Welcome to the FunTube wiki!
 
 * [Backend Routes](https://github.com/elevenstand7/FunTube/wiki/Backend-Routes)
 
-*[Frontend Routes](https://github.com/elevenstand7/FunTube/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/elevenstand7/FunTube/wiki/Frontend-Routes)
