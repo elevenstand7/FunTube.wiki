@@ -1,0 +1,20 @@
++ `/`
+  + `VideoIndex`
+    + `VideoIndexItem`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/users/:id`
+  + `ProfileComponent`
+  + `VideoIndex`
+    + `VideoIndexItem`
++ `/videos/new`
+  + `VideoForm`
++ `/videos/:videoId`
+  + `VideoShow`
+  + `CommentIndex`
+    + `CommentIndexItem`
+  + `CommentForm`
++ `/videos/:videoId/edit`
+  + `VideoForm`
