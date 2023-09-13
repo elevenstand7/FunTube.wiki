@@ -1,3 +1,4 @@
+```JS
 {
     entities: {
         users: { 
@@ -98,3 +99,4 @@
         sessionErrors: ['session expired']
     }
 }
+```
