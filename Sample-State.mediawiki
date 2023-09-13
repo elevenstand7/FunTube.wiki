@@ -28,7 +28,7 @@
             },
             22: {
                 id: 22,
-                title:'stuady with me for 1 hour',
+                title:'study with me for 1 hour',
                 description:'Hey guys, here's a study vlog with Lofi music.',
                 user_id:2,
                 likes: 2
