@@ -4,3 +4,5 @@ Welcome to the FunTube wiki!
 
 * [Database Schema](https://github.com/elevenstand7/FunTube/wiki/Database-Schema)
 
+* [ample State](https://github.com/elevenstand7/FunTube/wiki/Sample-State)
+
