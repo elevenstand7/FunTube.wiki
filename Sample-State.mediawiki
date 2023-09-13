@@ -21,7 +21,7 @@
         videos: { 
             21: {
                 id: 21,
-                title:'stuady with me/calm piano/Pomodoro',
+                title:'study with me/calm piano/Pomodoro',
                 description:'Let's study together!',
                 user_id:3,
                 likes: 2
@@ -29,7 +29,7 @@
             22: {
                 id: 22,
                 title:'stuady with me for 1 hour',
-                description:'Hey guys, here's a study vlog with lofi music.',
+                description:'Hey guys, here's a study vlog with Lofi music.',
                 user_id:2,
                 likes: 2
             },
