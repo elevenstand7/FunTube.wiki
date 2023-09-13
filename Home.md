@@ -7,3 +7,5 @@ Welcome to the FunTube wiki!
 * [Sample State](https://github.com/elevenstand7/FunTube/wiki/Sample-State)
 
 * [Backend Routes](https://github.com/elevenstand7/FunTube/wiki/Backend-Routes)
+
+*[Frontend Routes](https://github.com/elevenstand7/FunTube/wiki/Frontend-Routes)
