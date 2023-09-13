@@ -1,6 +1,6 @@
 Welcome to the FunTube wiki!
 
-# Bluebird Design Documents
+# FunTube Design Documents
 
 [FunTube Live](www.google.com)
 
