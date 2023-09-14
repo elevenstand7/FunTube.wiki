@@ -7,7 +7,7 @@
 ### `users`
  + `GET /api/users` - return user's profile page
  + `POST /api/users` - sign up
- + `GET /api/users/show` - return user's channel page
+ + `GET /api/users/:id` - return user's channel page
 
 ### `session`
  + `GET /api/session` - restore session
