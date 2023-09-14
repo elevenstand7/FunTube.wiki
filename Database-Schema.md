@@ -30,7 +30,7 @@
 * `user_id` references to `user`
 * `videos` belongs to `user`
 * `videos` has many `comments`
-* `videos` has many `likes`/`dislikes`
+* `videos` has many `likes`
 
 ***
 
@@ -52,7 +52,7 @@
 
 ***
 
-### `likes`/`dislikes`
+### `likes`
 
 | column name | data type |             details            |
 |---------------|-----------|------------------------------|
