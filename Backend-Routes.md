@@ -27,5 +27,5 @@
  + `DELETE /api/comments/:id` - remove a comment
 
 ### `likes`
- + `POST /api/videos/:video_id/likes` - add likes on a specific video
- + `DELETE /api/videos/:video_id/likes` - unlike a video
+ + `POST /api/likes` - add likes on a specific video
+ + `DELETE /api/likes` - unlike a video
