@@ -28,14 +28,14 @@
             },
             22: {
                 id: 22,
-                title:'study with me for 1 hour',
-                description:'Hey guys, here's a study vlog with Lofi music.',
+                title:'Study with me for 1 hour',
+                description:'Hi guys, here's a study vlog with Lofi music.',
                 userId:2,
                 likes: 2
             },
             23: {
                 id: 23,
-                title:'a productive day',
+                title:'A productive day',
                 description:'Hey guys, I hope you enjoyed the video!',
                 userId:1,
                 likes: 3
@@ -50,13 +50,13 @@
             },
             32:{
                 id: 32,
-                body:'I really like to study with your video!',
+                body:'I really enjoy studying with your video!',
                 authorId:1,
                 videoId:2
             },
             33:{
                 id: 33,
-                body:'Like the bgm!',
+                body:'I like the bgm!',
                 authorId:2,
                 videoId:3
             },
