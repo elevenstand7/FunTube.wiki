@@ -22,10 +22,10 @@
  + `DELETE /api/video/:id` - remove a video
 
 ### `comments`
- + `POST /api/videos/:video_id/comments` - create a comment on a specific video
+ + `POST /api/comments` - create a comment 
  + `PATCH /api/comments/:id` - update a comment
  + `DELETE /api/comments/:id` - remove a comment
 
 ### `likes`
- + `POST /api/likes` - add likes on a specific video
+ + `POST /api/likes` - add likes on a video
  + `DELETE /api/likes` - unlike a video
